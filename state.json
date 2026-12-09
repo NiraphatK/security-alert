@@ -1,6 +1,8 @@
 {
  "digest": "2026-12-09",
- "fail": {},
+ "fail": {
+  "NVD": 1
+ },
  "seen": {
   "cve:CVE-2025-15660": "2026-12-03T02:20:19+00:00",
   "cve:CVE-2025-3274": "2026-12-08T21:20:18+00:00",
@@ -2036,7 +2038,6 @@
   "news:https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks": "2026-11-16T11:25:18+00:00",
   "news:https://www.securityweek.com/recently-patched-barracuda-vulnerabilities-exploited-in-attacks": "2026-11-11T07:55:17+00:00",
   "news:https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability": "2026-12-08T10:45:16+00:00",
-  "news:https://www.securityweek.com/revolve-puts-data-breach-victim-count-at-1-5-million": "2026-11-09T14:15:18+00:00",
   "news:https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce": "2026-11-20T10:40:19+00:00",
   "news:https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization": "2026-11-18T13:40:26+00:00",
   "news:https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised": "2026-11-27T07:40:18+00:00",
