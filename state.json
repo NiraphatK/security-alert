@@ -1,8 +1,6 @@
 {
  "digest": "2026-12-09",
- "fail": {
-  "NVD": 1
- },
+ "fail": {},
  "seen": {
   "cve:CVE-2025-15660": "2026-12-03T02:20:19+00:00",
   "cve:CVE-2025-3274": "2026-12-08T21:20:18+00:00",
@@ -1634,7 +1632,6 @@
   "news:https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html": "2026-11-23T18:00:20+00:00",
   "news:https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": "2026-11-30T16:20:16+00:00",
   "news:https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html": "2026-11-16T17:15:19+00:00",
-  "news:https://thehackernews.com/2026/11/weekly-recap-sshole-exploited-apt-root.html": "2026-11-09T14:25:18+00:00",
   "news:https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html": "2026-11-23T16:15:19+00:00",
   "news:https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html": "2026-11-20T19:05:18+00:00",
   "news:https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html": "2026-11-24T10:15:23+00:00",
