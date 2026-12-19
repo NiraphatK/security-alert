@@ -1,8 +1,6 @@
 {
  "digest": "2026-12-19",
- "fail": {
-  "NVD": 1
- },
+ "fail": {},
  "seen": {
   "cve:CVE-2024-35233": "2026-12-09T19:22:54+00:00",
   "cve:CVE-2025-15660": "2026-12-03T02:20:19+00:00",
@@ -1771,7 +1769,6 @@
   "news:https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html": "2026-11-21T11:30:17+00:00",
   "news:https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html": "2026-11-20T17:20:18+00:00",
   "news:https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html": "2026-11-20T06:55:18+00:00",
-  "news:https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html": "2026-11-19T10:10:18+00:00",
   "news:https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html": "2026-11-25T07:05:17+00:00",
   "news:https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html": "2026-11-25T12:05:19+00:00",
   "news:https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html": "2026-11-23T13:55:17+00:00",
@@ -1803,7 +1800,6 @@
   "news:https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html": "2026-11-24T10:55:18+00:00",
   "news:https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html": "2026-11-27T13:25:16+00:00",
   "news:https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html": "2026-11-26T11:45:16+00:00",
-  "news:https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html": "2026-11-19T10:10:18+00:00",
   "news:https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html": "2026-11-23T12:50:21+00:00",
   "news:https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html": "2026-11-20T12:40:17+00:00",
   "news:https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html": "2026-11-20T05:40:18+00:00",
