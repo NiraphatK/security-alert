@@ -1,7 +1,7 @@
 {
  "digest": "2027-01-02",
  "fail": {
-  "NVD": 2
+  "NVD": 3
  },
  "seen": {
   "cve:CVE-2024-35233": "2026-12-09T19:22:54+00:00",
@@ -2087,6 +2087,7 @@
   "news:https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html": "2027-01-02T12:55:16+00:00",
   "news:https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html": "2027-01-02T12:55:16+00:00",
   "news:https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": "2027-01-02T02:40:17+00:00",
+  "news:https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html": "2027-01-02T17:15:16+00:00",
   "news:https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": "2027-01-01T11:40:16+00:00",
   "news:https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": "2027-01-01T02:15:16+00:00",
   "news:https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": "2027-01-01T07:10:16+00:00",
