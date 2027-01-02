@@ -1,8 +1,6 @@
 {
  "digest": "2027-01-02",
- "fail": {
-  "NVD": 1
- },
+ "fail": {},
  "seen": {
   "cve:CVE-2024-35233": "2026-12-09T19:22:54+00:00",
   "cve:CVE-2025-3274": "2026-12-08T21:20:18+00:00",
@@ -2279,7 +2277,6 @@
   "news:https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed": "2026-12-21T14:20:21+00:00",
   "news:https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach": "2026-12-08T09:00:20+00:00",
   "news:https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people": "2026-12-17T11:00:25+00:00",
-  "news:https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims": "2026-12-03T12:10:18+00:00",
   "news:https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk": "2026-12-04T11:45:18+00:00",
   "news:https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe": "2026-12-23T13:55:21+00:00",
   "news:https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says": "2026-12-10T12:35:17+00:00",
