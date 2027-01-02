@@ -1,8 +1,6 @@
 {
  "digest": "2027-01-02",
- "fail": {
-  "NVD": 1
- },
+ "fail": {},
  "seen": {
   "cve:CVE-2024-35233": "2026-12-09T19:22:54+00:00",
   "cve:CVE-2025-3274": "2026-12-08T21:20:18+00:00",
@@ -2086,8 +2084,11 @@
   "news:https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": "2026-12-31T16:00:24+00:00",
   "news:https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": "2026-12-31T02:30:22+00:00",
   "news:https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html": "2027-01-01T11:40:16+00:00",
+  "news:https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html": "2027-01-02T12:55:16+00:00",
   "news:https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": "2027-01-01T06:15:16+00:00",
   "news:https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": "2027-01-01T07:10:16+00:00",
+  "news:https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html": "2027-01-02T12:55:16+00:00",
+  "news:https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html": "2027-01-02T12:55:16+00:00",
   "news:https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": "2027-01-02T02:40:17+00:00",
   "news:https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": "2027-01-01T11:40:16+00:00",
   "news:https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": "2027-01-01T02:15:16+00:00",
